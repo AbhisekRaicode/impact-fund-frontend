@@ -1,0 +1,155 @@
+/* src/App.css - Updated for Deep Navy Blue + Soft Cream Theme */
+
+/* Global reset / base styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Inter', 'Roboto', 'Helvetica', 'Arial', sans-serif;
+  background-color: #FAFBFD;          /* Soft cream/off-white background */
+  color: #0D1117;                     /* Near-black text */
+  min-height: 100vh;
+}
+
+/* Remove default centering & spinning logo animation (modern/professional feel) */
+.App {
+  text-align: left;                   /* Better readability than center */
+  min-height: 100vh;
+  background-color: #FAFBFD;
+}
+
+/* Optional: If you still want a centered hero/welcome section */
+.App-header {
+  background: linear-gradient(135deg, #0D47A1 0%, #082959 100%);  /* Deep navy gradient */
+  color: #FFFFFF;
+  min-height: 60vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 2rem;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+}
+
+/* Logo / Brand (if you keep the spinning one, make it optional) */
+.App-logo {
+  height: 20vmin;                     /* Smaller & more elegant */
+  pointer-events: none;
+}
+
+/* Only spin on reduced-motion preference off (accessibility) */
+@media (prefers-reduced-motion: no-preference) {
+  .App-logo {
+    animation: App-logo-spin infinite 25s linear;  /* Slower & smoother */
+  }
+}
+
+@keyframes App-logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* Links & accents */
+.App-link {
+  color: #5472D3;                     /* Lighter navy blue for links (theme.primary.light) */
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.2s ease;
+}
+
+.App-link:hover {
+  color: #FFFFFF;
+  text-decoration: underline;
+}
+
+/* Headings (use these classes in components) */
+h1, h2, h3, h4, h5, h6 {
+  color: #0D47A1;                     /* Deep navy for headings */
+  font-weight: 700;
+  margin-bottom: 1rem;
+}
+
+h1 {
+  font-size: 2.8rem;
+}
+
+h2 {
+  font-size: 2.2rem;
+}
+
+/* Buttons (global base - can override in MUI sx) */
+button {
+  font-family: inherit;
+  border-radius: 8px;
+  padding: 10px 24px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+button.primary {
+  background-color: #0D47A1;
+  color: #FFFFFF;
+  border: none;
+}
+
+button.primary:hover {
+  background-color: #082959;
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(13, 71, 161, 0.25);
+}
+
+button.outlined {
+  background: transparent;
+  border: 2px solid #0D47A1;
+  color: #0D47A1;
+}
+
+button.outlined:hover {
+  background: rgba(13, 71, 161, 0.08);
+}
+
+/* Cards / Sections (common in dashboards) */
+.card {
+  background-color: #FFFFFF;
+  border: 1px solid #E8ECEF;
+  border-radius: 12px;
+  padding: 1.5rem;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+  transition: all 0.2s ease;
+}
+
+.card:hover {
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.1);
+  transform: translateY(-4px);
+}
+
+/* Muted text */
+.text-secondary {
+  color: #6C757D;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .App-header {
+    min-height: 50vh;
+    padding: 1.5rem;
+  }
+
+  h1 {
+    font-size: 2.2rem;
+  }
+
+  h2 {
+    font-size: 1.8rem;
+  }
+}
